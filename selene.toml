@@ -1,4 +1,5 @@
 std = "neovim"
 
-[rules]
+[lints]
 mixed_table = "allow"
+global_usage = "allow"
