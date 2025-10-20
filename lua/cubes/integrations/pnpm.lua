@@ -1,7 +1,5 @@
 local Pnpm = {}
 
-_G.Pnpm = Pnpm
-
 local validation_msg = "Array or string expected, but got: "
 
 ---@param packages string[] | string Npm packages to install.
